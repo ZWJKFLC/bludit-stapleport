@@ -8,7 +8,14 @@ Use Bludit 3.22.0, 64-bit PHP 8.2+ with cURL and PDO SQLite and a secure HTTPS o
 
 Create an empty SQLite file in a dedicated private directory outside the document root, writable only by the PHP service account. Set the following environment variables for the PHP worker, replacing the example values. Never enter a seed or private key.
 
-
+```ini
+SP_ORIGIN=https://example.org
+SP_DB=/var/lib/stapleport/test.sqlite
+SP_TREASURY=YOUR_PUBLIC_EVM_ADDRESS
+SP_MODE=test
+SP_AMOUNT=0.99
+SP_CURRENCY=EUR
+```
 
 Use an exact origin without a trailing slash. HTTP is only supported on 127.0.0.1 for local testing. Use USD or EUR and two decimal places. Exclude sp_tip, sp_checkout and sp_status queries from caches, analytics and URL logs. Keep the browser Origin header intact. Creation is limited to one attempt per three seconds per database. Add per-client limits at your proxy. Back up the database and monitor disk usage.
 
@@ -24,4 +31,4 @@ No invoice is requested until the reader submits the form. The server contacts a
 
 ## Development
 
-The prebuilt page is included. In ui run . See LICENSE and THIRD_PARTY.txt.
+The prebuilt page is included. In ui run `npm ci && npm test && npm run build`. See LICENSE and THIRD_PARTY.txt.
