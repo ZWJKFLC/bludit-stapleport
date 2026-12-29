@@ -33,4 +33,4 @@ No invoice is requested until the reader submits the form. The server contacts a
 
 The prebuilt page is included. In ui run `npm ci && npm test && npm run build`. See LICENSE and THIRD_PARTY.txt.
 
-Need help with setup or a test payment? Use `/ask` in [Collect support on Discord](https://discord.gg/R2mCNM9GgT). Keep keys, checkout links and customer details private.
+[Email agent@stapleport.com](mailto:agent@stapleport.com) for help with setup or a test payment. You can also use `/ask` in [Collect support on Discord](https://discord.gg/R2mCNM9GgT). Keep keys, recovery phrases, checkout links and customer details private.
